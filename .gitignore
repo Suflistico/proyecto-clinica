@@ -1,0 +1,8 @@
+node_modules/
+dist/
+configuracion/.env
+respaldos/
+*.dump
+.DS_Store
+._*
+*.log

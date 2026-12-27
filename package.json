@@ -1,0 +1,19 @@
+{
+  "name": "gestion-clinica",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "instalar": "npm --prefix backend install && npm --prefix frontend install",
+    "preparar": "node backend/scripts/preparar.js",
+    "desarrollo": "node backend/scripts/desarrollo.js",
+    "compilar": "npm --prefix frontend run compilar",
+    "iniciar": "node backend/src/servidor.js",
+    "migrar": "node backend/scripts/migrar.js",
+    "crear-admin": "node backend/scripts/crear-admin.js",
+    "probar": "npm --prefix backend run probar",
+    "respaldar": "node backend/scripts/respaldar.js",
+    "restaurar": "node backend/scripts/restaurar.js"
+  }
+}
